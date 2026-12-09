@@ -1,20 +1,20 @@
 {
-  "name": "parakeet_mlx",
-  "package": "parakeet-mlx",
-  "version": "1.0.0",
-  "title": "مكتبة parakeet_mlx — مكتبة parakeet_mlx للغة APL للغة APL",
-  "description": "مكتبة parakeet_mlx للغة APL. كلمات عربية للغة APL تلف حزمة parakeet_mlx.",
-  "entry": "parakeet_mlx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "parakeet-mlx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "parakeet_mlx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-parakeet_mlx"
+ "name": "parakeet_mlx",
+ "package": "parakeet-mlx",
+ "version": "1.0.0",
+ "title": "مكتبة parakeet_mlx للغة APL",
+ "description": "مكتبة parakeet_mlx للغة APL. كلمات عربية للغة APL تلف حزمة parakeet_mlx.",
+ "entry": "parakeet_mlx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "parakeet-mlx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "parakeet_mlx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-parakeet_mlx"
 }
